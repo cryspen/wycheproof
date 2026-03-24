@@ -3,7 +3,7 @@ module github.com/c2sp/wycheproof
 go 1.24.0
 
 require (
-	filippo.io/edwards25519 v1.1.0
+	filippo.io/edwards25519 v1.1.1
 	github.com/atombender/go-jsonschema v0.22.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.1
 )
